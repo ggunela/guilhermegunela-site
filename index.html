@@ -1,0 +1,3280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Guilherme Gunela — Advocacia em Direito Digital e Trabalhista Bancário | OAB/SP 547.124</title>
+  <meta name="description" content="Advocacia em LGPD, recuperação de contas bloqueadas (Instagram, WhatsApp, Mercado Livre), golpes do PIX e direitos de bancários. Atendimento em todo o Brasil. Sede em Ribeirão Preto/SP." />
+  <meta name="keywords" content="advogado, direito digital, LGPD, golpe do PIX, conta bloqueada Instagram, direito trabalhista bancário, Ribeirão Preto, OAB/SP 547.124, Guilherme Gunela" />
+  <meta name="author" content="Guilherme Gunela" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Guilherme Gunela — Advocacia em Direito Digital e Trabalhista Bancário" />
+  <meta property="og:description" content="Atuação em LGPD, contas bloqueadas, golpes do PIX e direitos de bancários. Atendimento em todo o Brasil." />
+  <meta property="og:image" content="og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://guilhermegunela.adv.br" />
+  <meta property="og:site_name" content="Guilherme Gunela Advocacia" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guilherme Gunela — Advocacia em Direito Digital e Trabalhista Bancário" />
+  <meta name="twitter:description" content="Atuação técnica e personalizada. Atendimento em todo o Brasil. Sede em Ribeirão Preto/SP." />
+  <meta name="twitter:image" content="og-image.jpg" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#1c2f4a" />
+
+  <!-- Google Fonts: Playfair Display + Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org Attorney -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Attorney",
+    "name": "Guilherme Gunela",
+    "alternateName": "Guilherme Gunela Advocacia",
+    "description": "Advocacia em Direito Digital (LGPD, contas bloqueadas, golpes do PIX, remoção de conteúdo) e Direito Trabalhista Bancário.",
+    "url": "https://guilhermegunela.adv.br",
+    "image": "https://guilhermegunela.adv.br/og-image.jpg",
+    "telephone": "+55-16-98106-3384",
+    "email": "contato@guilhermegunela.adv.br",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ribeirão Preto",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "areaServed": { "@type": "Country", "name": "Brasil" },
+    "knowsLanguage": ["pt-BR", "en"],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "Ordem dos Advogados do Brasil — Seccional São Paulo",
+      "identifier": "OAB/SP 547.124"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Faculdade de Direito de Franca"
+    },
+    "knowsAbout": [
+      "Direito Digital",
+      "LGPD",
+      "Recuperação de contas em plataformas digitais",
+      "Golpe do PIX",
+      "Direito Trabalhista Bancário",
+      "Cargo de confiança bancário"
+    ],
+    "sameAs": ["https://instagram.com/guilhermegunela"]
+  }
+  </script>
+
+  <style>
+    /* =========================================================
+       1. RESET E VARIÁVEIS
+       ========================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --cor-marinho: #1c2f4a;
+      --cor-marinho-escuro: #15243a;
+      --cor-dourado: #D4AF37;
+      --cor-dourado-claro: #e6c659;
+      --cor-prata: #C4C9CF;
+      --cor-grafite: #4A4F55;
+      --cor-branco: #FFFFFF;
+      --cor-offwhite: #FAFAF7;
+
+      --fonte-titulo: 'Playfair Display', Georgia, serif;
+      --fonte-corpo: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      --container: 1200px;
+      --gutter: 24px;
+
+      --tr-rapida: 200ms ease;
+      --tr-padrao: 300ms ease;
+      --tr-suave: 400ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--fonte-corpo);
+      color: var(--cor-grafite);
+      background: var(--cor-branco);
+      line-height: 1.6;
+      font-weight: 400;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; transition: color var(--tr-padrao); }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+    /* =========================================================
+       2. UTILITÁRIOS
+       ========================================================= */
+    .container {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 var(--gutter);
+    }
+
+    .filete {
+      display: inline-block;
+      width: 60px;
+      height: 1px;
+      background: var(--cor-dourado);
+    }
+
+    .filete-bloco {
+      display: block;
+      width: 60px;
+      height: 1px;
+      background: var(--cor-dourado);
+      margin: 0 auto;
+    }
+
+    .pretitulo {
+      font-family: var(--fonte-corpo);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 3px;
+      color: var(--cor-dourado);
+      text-transform: uppercase;
+      display: inline-block;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--fonte-titulo);
+      font-weight: 500;
+      color: var(--cor-marinho);
+      line-height: 1.2;
+    }
+
+    h2 { font-size: 36px; margin-bottom: 24px; }
+    h3 { font-size: 22px; }
+    p { margin-bottom: 16px; color: var(--cor-grafite); }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 800ms ease, transform 800ms ease;
+    }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    /* =========================================================
+       3. HEADER
+       ========================================================= */
+    /*
+       Header com 3 estados visuais, ditados pela seção que está atrás dele:
+       - .tema-marinho-topo  → fundo marinho, sem sombra (estado inicial sobre Hero)
+       - .tema-claro         → fundo branco, texto marinho (sobre Hero rolado, CTA Final, Contato)
+       - .tema-escuro        → fundo marinho, texto branco, com sombra (sobre Situações...Conteúdo Jurídico)
+       A troca entre claro/escuro é feita pelo IntersectionObserver dos data-tema.
+    */
+    .header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: var(--cor-marinho);
+      transition: background var(--tr-padrao), box-shadow var(--tr-padrao), color var(--tr-padrao);
+    }
+
+    .header.tema-claro {
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: saturate(180%) blur(8px);
+      -webkit-backdrop-filter: saturate(180%) blur(8px);
+      box-shadow: 0 1px 12px rgba(28, 47, 74, 0.08);
+    }
+
+    .header.tema-escuro {
+      background: var(--cor-marinho);
+      box-shadow: 0 1px 12px rgba(28, 47, 74, 0.25);
+    }
+
+    .header.tema-marinho-topo {
+      background: var(--cor-marinho);
+      box-shadow: none;
+    }
+
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px var(--gutter);
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+
+    .marca {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .marca__logo {
+      height: 44px;
+      width: 44px;
+      flex-shrink: 0;
+      position: relative;
+      display: block;
+    }
+
+    /* Duas imagens empilhadas — alterna pelo tema do header */
+    .marca__logo-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: opacity var(--tr-padrao);
+    }
+
+    /* Por padrão (header marinho/topo ou tema-escuro): mostra dourado */
+    .marca__logo-img--marinho { opacity: 0; }
+    .marca__logo-img--dourado { opacity: 1; }
+
+    /* No tema claro (header branco): mostra marinho */
+    .header.tema-claro .marca__logo-img--marinho { opacity: 1; }
+    .header.tema-claro .marca__logo-img--dourado { opacity: 0; }
+
+    .marca__texto {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .marca__nome {
+      font-family: var(--fonte-titulo);
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 2.5px;
+      color: var(--cor-branco);
+      transition: color var(--tr-padrao);
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--cor-dourado);
+      margin-bottom: 4px;
+    }
+
+    .marca__sub {
+      font-family: var(--fonte-corpo);
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 4px;
+      color: var(--cor-dourado);
+      text-transform: uppercase;
+    }
+
+    .header.tema-claro .marca__nome { color: var(--cor-marinho); }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav__list {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .nav__link {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--cor-branco);
+      padding: 6px 0;
+      position: relative;
+      transition: color var(--tr-padrao);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    /* Filete dourado de hover (linha que cresce embaixo) */
+    .nav__link::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--cor-dourado);
+      transition: width var(--tr-padrao);
+    }
+
+    .nav__link:hover::before,
+    .nav__link:focus-visible::before { width: 100%; }
+
+    .header.tema-claro .nav__link { color: var(--cor-marinho); }
+
+    /* Link de duas linhas (ex.: Conteúdo / Jurídico) */
+    .nav__link--duas-linhas {
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      line-height: 1.15;
+      padding: 2px 0;
+    }
+    .nav__link--duas-linhas span {
+      display: block;
+    }
+
+    .nav__item--has-submenu { position: relative; }
+
+    /* Seta dropdown via ::after (não conta como elemento extra na altura) */
+    .nav__link--has-arrow {
+      cursor: pointer;
+    }
+    .nav__link--has-arrow::after {
+      content: '▾';
+      font-size: 9px;
+      line-height: 1;
+      display: inline-block;
+      transform: translateY(1px);
+    }
+
+    .submenu {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%) translateY(8px);
+      background: var(--cor-branco);
+      border: 1px solid var(--cor-prata);
+      border-top: 2px solid var(--cor-dourado);
+      min-width: 280px;
+      padding: 12px 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--tr-padrao), transform var(--tr-padrao), visibility var(--tr-padrao);
+      box-shadow: 0 8px 24px rgba(28, 47, 74, 0.1);
+      list-style: none;
+    }
+
+    .nav__item--has-submenu:hover .submenu,
+    .nav__item--has-submenu:focus-within .submenu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .submenu li a {
+      display: block;
+      padding: 12px 20px;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+      color: var(--cor-grafite);
+      text-transform: none;
+      font-weight: 400;
+      transition: background var(--tr-padrao), color var(--tr-padrao);
+    }
+
+    .submenu li a strong {
+      display: block;
+      font-weight: 600;
+      color: var(--cor-marinho);
+      font-family: var(--fonte-titulo);
+      font-size: 15px;
+      margin-bottom: 2px;
+    }
+
+    .submenu li a:hover {
+      background: var(--cor-offwhite);
+      color: var(--cor-marinho);
+    }
+
+    .hamburguer {
+      display: none;
+      width: 32px;
+      height: 32px;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .hamburguer span {
+      display: block;
+      width: 22px;
+      height: 1.5px;
+      background: var(--cor-branco);
+      transition: transform var(--tr-padrao), opacity var(--tr-padrao), background var(--tr-padrao);
+    }
+
+    .header.tema-claro .hamburguer span { background: var(--cor-marinho); }
+    .hamburguer.is-open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburguer.is-open span:nth-child(2) { opacity: 0; }
+    .hamburguer.is-open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+    /* =========================================================
+       4. HERO
+       ========================================================= */
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      background: var(--cor-marinho);
+      color: var(--cor-branco);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 130px var(--gutter) 90px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+      background-size: 80px 80px;
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 1px;
+      height: 60px;
+      background: linear-gradient(to bottom, transparent, var(--cor-dourado));
+    }
+
+    .hero__inner {
+      position: relative;
+      text-align: center;
+      max-width: 920px;
+      z-index: 1;
+    }
+
+    .hero__filete { margin-bottom: 28px; }
+
+    .hero h1 {
+      font-family: var(--fonte-titulo);
+      font-size: clamp(36px, 6vw, 56px);
+      font-weight: 500;
+      color: var(--cor-branco);
+      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+    }
+
+    .hero__sub {
+      font-family: var(--fonte-corpo);
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 3.5px;
+      color: var(--cor-dourado);
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      line-height: 1.7;
+    }
+
+    .hero__lead {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.78);
+      max-width: 760px;
+      margin: 0 auto 44px;
+      line-height: 1.75;
+    }
+
+    .hero__ctas {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+      align-items: stretch;
+    }
+
+    .btn-area {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 22px 32px;
+      background: transparent;
+      border: 1px solid var(--cor-dourado);
+      color: var(--cor-branco);
+      transition: background var(--tr-padrao), color var(--tr-padrao), transform var(--tr-padrao);
+      width: 360px;
+      max-width: 100%;
+      text-align: left;
+    }
+
+    .btn-area:hover,
+    .btn-area:focus-visible {
+      background: var(--cor-dourado);
+      color: var(--cor-marinho);
+      transform: translateY(-2px);
+    }
+
+    .btn-area__principal {
+      font-family: var(--fonte-titulo);
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .btn-area__sec {
+      font-family: var(--fonte-corpo);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 32px;
+      background: var(--cor-dourado);
+      color: var(--cor-marinho);
+      font-size: 12px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 600;
+      border: 1px solid var(--cor-dourado);
+      transition: background var(--tr-padrao), transform var(--tr-padrao), color var(--tr-padrao);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--cor-dourado-claro);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .btn-whatsapp--outline {
+      background: transparent;
+      color: var(--cor-branco);
+      border-color: var(--cor-dourado);
+    }
+
+    .btn-whatsapp--outline:hover {
+      background: var(--cor-dourado);
+      color: var(--cor-marinho);
+    }
+
+    .hero__cta-final {
+      margin-top: 16px;
+    }
+
+    /* =========================================================
+       5. SITUAÇÕES (DOR)
+       ========================================================= */
+    .situacoes {
+      background: var(--cor-offwhite);
+      padding: 110px var(--gutter);
+    }
+
+    .situacoes__inner {
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .situacoes__inner .pretitulo { margin-bottom: 16px; }
+
+    .situacoes h2 {
+      margin-bottom: 40px;
+    }
+
+    .situacoes__lista {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      max-width: 720px;
+      margin: 0 auto 36px;
+      text-align: left;
+    }
+
+    .situacoes__lista li {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 22px 0;
+      border-top: 1px solid var(--cor-prata);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--cor-grafite);
+    }
+
+    .situacoes__lista li:last-child {
+      border-bottom: 1px solid var(--cor-prata);
+    }
+
+    .situacoes__lista li svg {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      color: var(--cor-dourado);
+      margin-top: 2px;
+    }
+
+    .situacoes__nota {
+      font-family: var(--fonte-titulo);
+      font-style: italic;
+      font-size: 18px;
+      color: var(--cor-marinho);
+      max-width: 640px;
+      margin: 0 auto 36px;
+      line-height: 1.6;
+    }
+
+    /* =========================================================
+       6. ÁREAS DE ATUAÇÃO
+       ========================================================= */
+    .areas {
+      background: var(--cor-branco);
+      padding: 120px var(--gutter);
+    }
+
+    .areas__header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 70px;
+    }
+
+    .areas__header .pretitulo { margin-bottom: 16px; }
+
+    .areas__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+
+    .card-area {
+      background: var(--cor-branco);
+      border: 1px solid var(--cor-dourado);
+      padding: 56px 48px;
+      transition: transform var(--tr-suave), box-shadow var(--tr-suave);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-area:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(28, 47, 74, 0.08);
+    }
+
+    .card-area__icone {
+      width: 56px;
+      height: 56px;
+      margin-bottom: 24px;
+      color: var(--cor-marinho);
+    }
+
+    .card-area .pretitulo { margin-bottom: 12px; }
+
+    .card-area__titulo {
+      font-family: var(--fonte-titulo);
+      font-size: 26px;
+      font-weight: 500;
+      color: var(--cor-marinho);
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .card-area__sub {
+      font-family: var(--fonte-corpo);
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: var(--cor-dourado);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .card-area__desc {
+      font-size: 15px;
+      color: var(--cor-grafite);
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+
+    .bullets {
+      list-style: none;
+      margin-bottom: 32px;
+    }
+
+    .bullets li {
+      position: relative;
+      padding: 12px 0 12px 24px;
+      font-size: 15px;
+      color: var(--cor-grafite);
+      line-height: 1.5;
+      border-bottom: 1px solid rgba(196, 201, 207, 0.4);
+    }
+
+    .bullets li:last-child { border-bottom: none; }
+
+    .bullets li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 21px;
+      width: 14px;
+      height: 1px;
+      background: var(--cor-dourado);
+    }
+
+    .btn-card {
+      align-self: flex-start;
+      margin-top: auto;
+      padding: 14px 26px;
+      background: var(--cor-marinho);
+      color: var(--cor-branco);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      transition: background var(--tr-padrao), color var(--tr-padrao);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-card:hover {
+      background: var(--cor-dourado);
+      color: var(--cor-marinho);
+    }
+
+    .btn-card svg { width: 14px; height: 14px; }
+
+    /* =========================================================
+       7. COMO FUNCIONA O ATENDIMENTO
+       ========================================================= */
+    .processo {
+      background: var(--cor-offwhite);
+      padding: 120px var(--gutter);
+    }
+
+    .processo__header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 70px;
+    }
+
+    .processo__header .pretitulo { margin-bottom: 16px; }
+
+    .processo__passos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      max-width: 1000px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .passo {
+      text-align: center;
+      padding: 40px 28px;
+      background: var(--cor-branco);
+      border: 1px solid var(--cor-prata);
+      position: relative;
+      transition: border-color var(--tr-padrao), transform var(--tr-padrao);
+    }
+
+    .passo:hover {
+      border-color: var(--cor-dourado);
+      transform: translateY(-3px);
+    }
+
+    .passo__numero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border: 1px solid var(--cor-dourado);
+      color: var(--cor-dourado);
+      font-family: var(--fonte-titulo);
+      font-size: 22px;
+      font-weight: 500;
+      margin-bottom: 24px;
+      transform: rotate(45deg);
+    }
+
+    .passo__numero span {
+      transform: rotate(-45deg);
+    }
+
+    .passo h3 {
+      font-family: var(--fonte-titulo);
+      font-size: 20px;
+      color: var(--cor-marinho);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .passo p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* =========================================================
+       8. PUBLICAÇÕES (Artigos + Instagram)
+       ========================================================= */
+    .publicacoes {
+      background: var(--cor-branco);
+      padding: 120px var(--gutter);
+    }
+
+    .publicacoes__header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 60px;
+    }
+
+    .publicacoes__header .pretitulo { margin-bottom: 16px; }
+
+    .publicacoes__header .disclaimer {
+      font-size: 13px;
+      font-style: italic;
+      color: var(--cor-grafite);
+      opacity: 0.75;
+      margin-top: 8px;
+    }
+
+    .publicacoes__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      max-width: var(--container);
+      margin: 0 auto 72px;
+    }
+
+    .artigo-card {
+      display: flex;
+      flex-direction: column;
+      padding: 36px 32px;
+      border: 1px solid var(--cor-prata);
+      transition: border-color var(--tr-padrao), transform var(--tr-padrao);
+      background: var(--cor-branco);
+    }
+
+    .artigo-card:hover {
+      border-color: var(--cor-dourado);
+      transform: translateY(-3px);
+    }
+
+    .artigo-card__meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .artigo-card__data {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      color: var(--cor-grafite);
+      text-transform: uppercase;
+    }
+
+    .artigo-card__badge {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--cor-marinho);
+      padding: 4px 10px;
+      border: 1px solid var(--cor-dourado);
+      background: rgba(212, 175, 55, 0.08);
+      font-weight: 600;
+    }
+
+    .artigo-card__titulo {
+      font-family: var(--fonte-titulo);
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--cor-marinho);
+      margin-bottom: 14px;
+      line-height: 1.3;
+    }
+
+    .artigo-card__resumo {
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--cor-grafite);
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .artigo-card__link {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--cor-dourado);
+      font-weight: 500;
+      align-self: flex-start;
+    }
+
+    .artigo-card__link:hover { color: var(--cor-marinho); }
+
+    /* Bloco Instagram */
+    .instagram-bloco {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding-top: 60px;
+      border-top: 1px solid var(--cor-prata);
+    }
+
+    .instagram-bloco__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .instagram-bloco__titulo {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .instagram-bloco__titulo svg {
+      width: 28px;
+      height: 28px;
+      color: var(--cor-marinho);
+    }
+
+    .instagram-bloco__titulo h3 {
+      font-family: var(--fonte-titulo);
+      font-size: 26px;
+      font-weight: 500;
+      color: var(--cor-marinho);
+      margin: 0;
+    }
+
+    .instagram-bloco__handle {
+      font-size: 13px;
+      color: var(--cor-grafite);
+      letter-spacing: 1px;
+    }
+
+    .instagram-link {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--cor-dourado);
+      font-weight: 500;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--cor-dourado);
+    }
+
+    .instagram-link:hover { color: var(--cor-marinho); border-color: var(--cor-marinho); }
+
+    /*
+      Embed do Instagram: a forma oficial é colar o blockquote do Instagram + script
+      embed.js para cada post individual. Para um feed dinâmico, é necessário widget de
+      terceiros (Elfsight, Tagembed, EmbedSocial). Abaixo está um placeholder em grid 3x1
+      preparado para receber blockquotes oficiais — basta substituir cada .ig-card por:
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/POST_ID/"...></blockquote>
+      e adicionar uma única vez ao final da página: <script async src="//www.instagram.com/embed.js"></script>
+    */
+    .instagram-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .ig-card {
+      aspect-ratio: 1 / 1;
+      background: var(--cor-offwhite);
+      border: 1px solid var(--cor-prata);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      transition: border-color var(--tr-padrao), transform var(--tr-padrao);
+    }
+
+    .ig-card:hover {
+      border-color: var(--cor-dourado);
+      transform: translateY(-2px);
+    }
+
+    .ig-card__icone {
+      width: 36px;
+      height: 36px;
+      color: var(--cor-marinho);
+      opacity: 0.4;
+      margin-bottom: 14px;
+    }
+
+    .ig-card__texto {
+      font-size: 12px;
+      color: var(--cor-grafite);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    /* =========================================================
+       9. AVALIAÇÕES GOOGLE
+       ========================================================= */
+    .avaliacoes {
+      background: var(--cor-offwhite);
+      padding: 120px var(--gutter);
+    }
+
+    .avaliacoes__header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 50px;
+    }
+
+    .avaliacoes__header .pretitulo { margin-bottom: 16px; }
+
+    /*
+      AVALIAÇÕES GOOGLE — EMBED:
+      Cole aqui o snippet do widget escolhido (ex.: Elfsight, Trustindex, EmbedReviews,
+      ou iframe direto do Google Maps com place_id). Recomendado: Elfsight Google Reviews —
+      gera um <div data-elfsight-app-lazy></div> + script único.
+      Enquanto não há widget configurado, o placeholder abaixo será exibido.
+    */
+    .avaliacoes__embed {
+      max-width: 1000px;
+      margin: 0 auto;
+      min-height: 360px;
+      background: var(--cor-branco);
+      border: 1px solid var(--cor-prata);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 32px;
+      text-align: center;
+    }
+
+    .avaliacoes__placeholder-icone {
+      width: 56px;
+      height: 56px;
+      color: var(--cor-dourado);
+      margin-bottom: 20px;
+    }
+
+    .avaliacoes__placeholder-titulo {
+      font-family: var(--fonte-titulo);
+      font-size: 22px;
+      color: var(--cor-marinho);
+      margin-bottom: 10px;
+    }
+
+    .avaliacoes__placeholder-texto {
+      font-size: 14px;
+      color: var(--cor-grafite);
+      max-width: 480px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* =========================================================
+       10. SOBRE
+       ========================================================= */
+    .sobre {
+      background: var(--cor-branco);
+      padding: 120px var(--gutter);
+    }
+
+    .sobre__inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 40% 60%;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .sobre__foto {
+      position: relative;
+      max-width: 320px;
+      width: 100%;
+    }
+
+    .sobre__foto img,
+    .sobre__foto .foto-placeholder {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-bottom: 2px solid var(--cor-dourado);
+    }
+
+    .foto-placeholder {
+      background: var(--cor-offwhite);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--cor-prata);
+      border-bottom: 2px solid var(--cor-dourado);
+    }
+
+    .sobre__conteudo h2 {
+      margin-top: 8px;
+      margin-bottom: 32px;
+    }
+
+    .sobre__conteudo p {
+      margin-bottom: 20px;
+      line-height: 1.8;
+    }
+
+    .formacao {
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid var(--cor-prata);
+    }
+
+    .formacao h3 {
+      font-size: 18px;
+      letter-spacing: 1px;
+      color: var(--cor-marinho);
+      margin-bottom: 18px;
+      font-family: var(--fonte-corpo);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .formacao__lista {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .formacao__lista li {
+      position: relative;
+      padding-left: 22px;
+      font-size: 15px;
+      color: var(--cor-grafite);
+      line-height: 1.5;
+    }
+
+    .formacao__lista li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 12px;
+      height: 1px;
+      background: var(--cor-dourado);
+    }
+
+    .missao {
+      font-family: var(--fonte-titulo);
+      font-style: italic;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--cor-grafite);
+      margin: 0;
+    }
+
+    /* =========================================================
+       11. CONTEÚDO JURÍDICO
+       ========================================================= */
+    .juridico {
+      background: var(--cor-offwhite);
+      padding: 120px var(--gutter);
+      border-top: 1px solid var(--cor-dourado);
+      border-bottom: 1px solid var(--cor-dourado);
+    }
+
+    .juridico__header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 60px;
+    }
+
+    .juridico__header .pretitulo { margin-bottom: 16px; }
+
+    .juridico__cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      max-width: 900px;
+      margin: 0 auto 64px;
+    }
+
+    .juridico-card {
+      background: var(--cor-branco);
+      border: 1px solid var(--cor-prata);
+      padding: 36px 32px;
+      position: relative;
+      transition: border-color var(--tr-padrao);
+    }
+
+    .juridico-card:hover { border-color: var(--cor-dourado); }
+
+    .juridico-card__icone {
+      width: 40px;
+      height: 40px;
+      color: var(--cor-marinho);
+      margin-bottom: 20px;
+    }
+
+    .juridico-card__badge {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--cor-dourado);
+      font-weight: 600;
+      padding: 4px 10px;
+      border: 1px solid var(--cor-dourado);
+    }
+
+    .juridico-card h3 {
+      font-family: var(--fonte-titulo);
+      font-size: 20px;
+      color: var(--cor-marinho);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .juridico-card p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .lista-espera {
+      max-width: 640px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 48px 32px;
+      background: var(--cor-branco);
+      border: 1px solid var(--cor-dourado);
+    }
+
+    .lista-espera h3 {
+      font-family: var(--fonte-titulo);
+      font-size: 26px;
+      color: var(--cor-marinho);
+      margin-bottom: 12px;
+    }
+
+    .lista-espera p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    .form-espera {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .form-espera input[type="email"] {
+      flex: 1;
+      padding: 14px 16px;
+      border: 1px solid var(--cor-prata);
+      font-family: var(--fonte-corpo);
+      font-size: 14px;
+      color: var(--cor-grafite);
+      background: var(--cor-branco);
+      transition: border-color var(--tr-padrao);
+    }
+
+    .form-espera input[type="email"]:focus {
+      outline: none;
+      border-color: var(--cor-dourado);
+    }
+
+    .btn-marinho {
+      padding: 14px 24px;
+      background: var(--cor-marinho);
+      color: var(--cor-branco);
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: background var(--tr-padrao);
+      border: 1px solid var(--cor-marinho);
+    }
+
+    .btn-marinho:hover {
+      background: var(--cor-dourado);
+      color: var(--cor-marinho);
+      border-color: var(--cor-dourado);
+    }
+
+    .checkbox-linha {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--cor-grafite);
+      text-align: left;
+    }
+
+    .checkbox-linha input[type="checkbox"] {
+      margin-top: 3px;
+      flex-shrink: 0;
+      accent-color: var(--cor-marinho);
+    }
+
+    .form-msg {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--cor-marinho);
+      font-style: italic;
+      min-height: 18px;
+    }
+
+    .juridico__disclaimer {
+      max-width: 760px;
+      margin: 56px auto 0;
+      text-align: center;
+      font-size: 12px;
+      font-style: italic;
+      color: var(--cor-grafite);
+      opacity: 0.75;
+      line-height: 1.7;
+    }
+
+    /* =========================================================
+       12. CTA FINAL
+       ========================================================= */
+    .cta-final {
+      background: var(--cor-marinho);
+      color: var(--cor-branco);
+      padding: 110px var(--gutter);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-final::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+      background-size: 80px 80px;
+      pointer-events: none;
+    }
+
+    .cta-final__inner {
+      position: relative;
+      max-width: 720px;
+      margin: 0 auto;
+      z-index: 1;
+    }
+
+    .cta-final .filete-bloco { margin-bottom: 28px; }
+
+    .cta-final h2 {
+      color: var(--cor-branco);
+      font-size: clamp(28px, 4vw, 38px);
+      margin-bottom: 18px;
+    }
+
+    .cta-final p {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.7;
+      margin-bottom: 36px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* =========================================================
+       13. CONTATO
+       ========================================================= */
+    .contato {
+      background: var(--cor-marinho-escuro);
+      color: var(--cor-branco);
+      padding: 120px var(--gutter);
+    }
+
+    .contato__header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 70px;
+    }
+
+    .contato__header h2 {
+      color: var(--cor-branco);
+      margin-bottom: 20px;
+    }
+
+    .contato__header p {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .contato__grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 80px;
+      max-width: var(--container);
+      margin: 0 auto;
+      align-items: start;
+    }
+
+    .info-lista {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .info-lista li {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .info-lista__icone {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      color: var(--cor-dourado);
+      margin-top: 2px;
+    }
+
+    .info-lista__texto {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .info-lista__rotulo {
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--cor-dourado);
+      font-weight: 600;
+    }
+
+    .info-lista__valor {
+      font-size: 15px;
+      color: var(--cor-branco);
+      transition: color var(--tr-padrao);
+    }
+
+    a.info-lista__valor:hover { color: var(--cor-dourado); }
+
+    .form-contato {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .form-grupo {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-grupo label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--cor-dourado);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .form-grupo input,
+    .form-grupo select,
+    .form-grupo textarea {
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid rgba(196, 201, 207, 0.4);
+      padding: 10px 0;
+      color: var(--cor-branco);
+      font-family: var(--fonte-corpo);
+      font-size: 15px;
+      transition: border-color var(--tr-padrao);
+    }
+
+    .form-grupo input:focus,
+    .form-grupo select:focus,
+    .form-grupo textarea:focus {
+      outline: none;
+      border-color: var(--cor-dourado);
+    }
+
+    .form-grupo select option {
+      background: var(--cor-marinho);
+      color: var(--cor-branco);
+    }
+
+    .form-grupo textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-contato .checkbox-linha {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 12px;
+    }
+
+    .form-contato .checkbox-linha a {
+      color: var(--cor-dourado);
+      text-decoration: underline;
+    }
+
+    .btn-dourado {
+      align-self: flex-start;
+      padding: 16px 36px;
+      background: var(--cor-dourado);
+      color: var(--cor-marinho);
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-weight: 600;
+      transition: background var(--tr-padrao), transform var(--tr-padrao);
+      border: 1px solid var(--cor-dourado);
+      margin-top: 8px;
+    }
+
+    .btn-dourado:hover {
+      background: var(--cor-dourado-claro);
+      transform: translateY(-2px);
+    }
+
+    .form-aviso {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.55);
+      line-height: 1.6;
+      font-style: italic;
+      margin-top: 4px;
+    }
+
+    .form-feedback {
+      font-size: 14px;
+      color: var(--cor-dourado);
+      margin-top: 8px;
+      min-height: 20px;
+    }
+
+    /* =========================================================
+       14. RODAPÉ
+       ========================================================= */
+    .rodape {
+      background: var(--cor-marinho-escuro);
+      color: var(--cor-prata);
+      padding: 80px var(--gutter) 28px;
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .rodape__inner {
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+
+    .rodape__grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .rodape__coluna h4 {
+      font-family: var(--fonte-corpo);
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--cor-dourado);
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .rodape__identificacao {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .rodape__marca {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .rodape__marca-logo {
+      width: 38px;
+      height: 38px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .rodape__marca-texto {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .rodape__marca-nome {
+      font-family: var(--fonte-titulo);
+      font-size: 16px;
+      letter-spacing: 2px;
+      color: var(--cor-branco);
+    }
+
+    .rodape__marca-sub {
+      font-size: 9px;
+      letter-spacing: 3px;
+      color: var(--cor-dourado);
+      text-transform: uppercase;
+    }
+
+    .rodape__oab {
+      font-size: 12px;
+      color: var(--cor-prata);
+      letter-spacing: 1px;
+    }
+
+    .rodape__lista {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .rodape__lista a,
+    .rodape__lista li {
+      font-size: 13px;
+      color: var(--cor-prata);
+      transition: color var(--tr-padrao);
+    }
+
+    .rodape__lista a:hover { color: var(--cor-dourado); }
+
+    .rodape__divisor {
+      width: 100%;
+      height: 1px;
+      background: rgba(212, 175, 55, 0.3);
+      margin-bottom: 24px;
+    }
+
+    .rodape__copy {
+      text-align: center;
+      font-size: 12px;
+      color: var(--cor-prata);
+      margin-bottom: 8px;
+    }
+
+    .rodape__provimento {
+      text-align: center;
+      font-size: 11px;
+      font-style: italic;
+      color: rgba(196, 201, 207, 0.6);
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* =========================================================
+       15. COOKIES
+       ========================================================= */
+    .cookies {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--cor-branco);
+      border-top: 2px solid var(--cor-dourado);
+      padding: 20px var(--gutter);
+      z-index: 200;
+      box-shadow: 0 -4px 20px rgba(28, 47, 74, 0.1);
+      transform: translateY(100%);
+      transition: transform 500ms ease;
+    }
+
+    .cookies.is-visible { transform: translateY(0); }
+
+    .cookies__inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .cookies__texto {
+      flex: 1;
+      min-width: 280px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--cor-grafite);
+    }
+
+    .cookies__texto a {
+      color: var(--cor-dourado);
+      text-decoration: underline;
+    }
+
+    .cookies__botoes {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-cookie {
+      padding: 12px 22px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      transition: all var(--tr-padrao);
+      cursor: pointer;
+    }
+
+    .btn-cookie--primario {
+      background: var(--cor-marinho);
+      color: var(--cor-branco);
+      border: 1px solid var(--cor-marinho);
+    }
+
+    .btn-cookie--primario:hover {
+      background: var(--cor-dourado);
+      color: var(--cor-marinho);
+      border-color: var(--cor-dourado);
+    }
+
+    .btn-cookie--secundario {
+      background: transparent;
+      color: var(--cor-marinho);
+      border: 1px solid var(--cor-marinho);
+    }
+
+    .btn-cookie--secundario:hover {
+      background: var(--cor-marinho);
+      color: var(--cor-branco);
+    }
+
+    /* =========================================================
+       16. MODAIS
+       ========================================================= */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 47, 74, 0.7);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      z-index: 300;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      transition: opacity 300ms ease;
+    }
+
+    .modal.is-active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .modal__conteudo {
+      background: var(--cor-branco);
+      max-width: 760px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 60px 56px;
+      border-top: 3px solid var(--cor-dourado);
+      position: relative;
+    }
+
+    .modal__fechar {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      color: var(--cor-grafite);
+      transition: color var(--tr-padrao);
+    }
+
+    .modal__fechar:hover { color: var(--cor-marinho); }
+
+    .modal__conteudo h2 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .modal__atualizacao {
+      font-size: 12px;
+      color: var(--cor-grafite);
+      opacity: 0.7;
+      margin-bottom: 24px;
+      letter-spacing: 1px;
+    }
+
+    .modal__conteudo h3 {
+      font-family: var(--fonte-titulo);
+      font-size: 18px;
+      color: var(--cor-marinho);
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .modal__conteudo h4 {
+      font-family: var(--fonte-corpo);
+      font-size: 13px;
+      color: var(--cor-marinho);
+      margin-top: 16px;
+      margin-bottom: 8px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .modal__conteudo p {
+      font-size: 14px;
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+
+    .modal__conteudo ul {
+      margin: 8px 0 16px 0;
+      padding-left: 20px;
+    }
+
+    .modal__conteudo ul li {
+      font-size: 14px;
+      line-height: 1.75;
+      margin-bottom: 6px;
+      color: var(--cor-grafite);
+    }
+
+    .modal__conteudo strong {
+      color: var(--cor-marinho);
+      font-weight: 600;
+    }
+
+    /* =========================================================
+       18. BOTÕES FLUTUANTES (WhatsApp + Instagram)
+       ========================================================= */
+    .botoes-flutuantes {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 150;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: bottom var(--tr-padrao);
+    }
+
+    .btn-flutuante {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(28, 47, 74, 0.25), 0 2px 6px rgba(0, 0, 0, 0.15);
+      transition: transform var(--tr-padrao), background var(--tr-padrao), opacity var(--tr-padrao);
+      opacity: 0;
+      transform: translateY(20px) scale(0.85);
+      pointer-events: none;
+    }
+
+    .btn-flutuante.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    .btn-flutuante:hover {
+      transform: translateY(-3px) scale(1.04);
+    }
+
+    .btn-flutuante svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .btn-flutuante--whatsapp {
+      background: var(--cor-dourado);
+      color: var(--cor-marinho);
+    }
+
+    .btn-flutuante--whatsapp:hover {
+      background: var(--cor-dourado-claro);
+    }
+
+    .btn-flutuante--instagram {
+      background: var(--cor-marinho);
+      color: var(--cor-dourado);
+      transition-delay: 80ms;
+    }
+
+    .btn-flutuante--instagram:hover {
+      background: var(--cor-marinho-escuro);
+    }
+
+    /* Sobe quando o banner de cookies está visível, para não sobrepor */
+    body.cookies-visivel .botoes-flutuantes {
+      bottom: 130px;
+    }
+
+    @media (max-width: 480px) {
+      .botoes-flutuantes {
+        bottom: 20px;
+        right: 20px;
+        gap: 12px;
+      }
+      .btn-flutuante {
+        width: 50px;
+        height: 50px;
+      }
+      .btn-flutuante svg {
+        width: 24px;
+        height: 24px;
+      }
+      body.cookies-visivel .botoes-flutuantes {
+        bottom: 200px;
+      }
+    }
+
+    /* =========================================================
+       19. RESPONSIVO
+       ========================================================= */
+    @media (max-width: 1024px) {
+      .sobre__inner { grid-template-columns: 1fr; gap: 48px; }
+      .sobre__foto { max-width: 280px; margin: 0 auto; }
+      .contato__grid { grid-template-columns: 1fr; gap: 56px; }
+      .rodape__grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+      .publicacoes__grid,
+      .processo__passos { grid-template-columns: repeat(2, 1fr); }
+      .instagram-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      :root { --gutter: 20px; }
+      h2 { font-size: 28px; }
+
+      .nav__list { display: none; }
+      .hamburguer { display: flex; }
+
+      .nav__list.is-open {
+        display: flex;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--cor-branco);
+        flex-direction: column;
+        padding: 20px;
+        gap: 0;
+        box-shadow: 0 8px 24px rgba(28, 47, 74, 0.1);
+        border-top: 1px solid var(--cor-dourado);
+      }
+
+      .nav__list.is-open .nav__link {
+        color: var(--cor-marinho);
+        padding: 14px 0;
+        border-bottom: 1px solid var(--cor-prata);
+        width: 100%;
+        display: block;
+      }
+
+      /* No mobile, o link de duas linhas volta a ser uma linha só (com espaço) */
+      .nav__list.is-open .nav__link--duas-linhas {
+        flex-direction: row;
+      }
+      .nav__list.is-open .nav__link--duas-linhas span {
+        display: inline;
+      }
+      .nav__list.is-open .nav__link--duas-linhas span:first-child::after {
+        content: ' ';
+      }
+
+      .nav__list.is-open .nav__item:last-child .nav__link {
+        border-bottom: none;
+      }
+
+      .nav__list.is-open .nav__item--has-submenu .submenu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: none;
+        background: var(--cor-offwhite);
+        padding: 0;
+        margin: 8px -20px 0;
+        width: calc(100% + 40px);
+        display: none;
+      }
+
+      .nav__list.is-open .nav__item--has-submenu.is-open .submenu { display: block; }
+
+      .hero { min-height: auto; padding: 140px var(--gutter) 80px; }
+      .btn-area { width: 100%; }
+      .hero__ctas { flex-direction: column; }
+
+      .areas__grid,
+      .processo__passos,
+      .publicacoes__grid,
+      .juridico__cards,
+      .instagram-grid { grid-template-columns: 1fr; }
+
+      .card-area { padding: 40px 28px; }
+      .form-row { grid-template-columns: 1fr; }
+      .rodape__grid { grid-template-columns: 1fr; gap: 36px; }
+      .form-espera { flex-direction: column; }
+      .modal__conteudo { padding: 40px 28px; }
+
+      .cookies__inner { flex-direction: column; align-items: stretch; gap: 16px; }
+      .cookies__botoes { justify-content: stretch; }
+      .btn-cookie { flex: 1; }
+
+      .situacoes,
+      .areas,
+      .processo,
+      .publicacoes,
+      .avaliacoes,
+      .sobre,
+      .juridico,
+      .cta-final,
+      .contato { padding: 80px var(--gutter); }
+    }
+
+    @media (max-width: 480px) {
+      .marca__nome { font-size: 13px; letter-spacing: 1.5px; }
+      .marca__sub { font-size: 8px; letter-spacing: 3px; }
+      .marca__logo { height: 38px; width: 38px; }
+
+      .hero h1 { font-size: 32px; }
+      .hero__sub { font-size: 11px; letter-spacing: 2.5px; }
+      h2 { font-size: 24px; }
+      .card-area__titulo { font-size: 22px; }
+      .modal__conteudo { padding: 32px 20px; }
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--cor-dourado);
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =====================================================
+       HEADER
+       ===================================================== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#inicio" class="marca" aria-label="Guilherme Gunela Advocacia — Início">
+        <picture class="marca__logo">
+          <img src="logo-monograma-dourado.png" alt="Guilherme Gunela Advocacia" class="marca__logo-img marca__logo-img--dourado" />
+          <img src="logo-monograma-marinho.png" alt="" class="marca__logo-img marca__logo-img--marinho" aria-hidden="true" />
+        </picture>
+        <div class="marca__texto">
+          <span class="marca__nome">GUILHERME GUNELA</span>
+          <span class="marca__sub">Advocacia</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list" id="navList">
+          <li class="nav__item"><a href="#inicio" class="nav__link">Início</a></li>
+          <li class="nav__item"><a href="#situacoes" class="nav__link">Situações</a></li>
+          <li class="nav__item nav__item--has-submenu">
+            <a href="#areas" class="nav__link nav__link--has-arrow" aria-haspopup="true" aria-expanded="false">Áreas</a>
+            <ul class="submenu" role="menu">
+              <li role="none">
+                <a href="#area-digital" role="menuitem">
+                  <strong>Direito Digital</strong>
+                  LGPD, Golpes Digitais e Contas Bloqueadas
+                </a>
+              </li>
+              <li role="none">
+                <a href="#area-trabalhista" role="menuitem">
+                  <strong>Direito Trabalhista</strong>
+                  Direitos Bancários<br/>
+                  Programa de Demissão Voluntária
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav__item"><a href="#processo" class="nav__link">Atendimento</a></li>
+          <li class="nav__item"><a href="#publicacoes" class="nav__link">Publicações</a></li>
+          <li class="nav__item"><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li class="nav__item"><a href="#juridico" class="nav__link nav__link--duas-linhas"><span>Conteúdo</span><span>Jurídico</span></a></li>
+          <li class="nav__item"><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+
+        <button class="hamburguer" id="hamburguer" aria-label="Abrir menu" aria-expanded="false" aria-controls="navList">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================
+         1. HERO
+         ===================================================== -->
+    <section class="hero" id="inicio" data-secao-fundo="escuro">
+      <div class="hero__inner">
+        <span class="filete hero__filete" aria-hidden="true"></span>
+        <h1>Guilherme Gunela</h1>
+        <p class="hero__sub">Advocacia em Direito Digital e Direito Trabalhista Bancário</p>
+        <p class="hero__lead">
+          Atuação técnica e personalizada em adequação à LGPD, recuperação de contas bloqueadas, golpes do PIX<br/>
+          e Direito Trabalhista Bancário — incluindo horas extras, metas abusivas e programas de demissão voluntária (PDV/PDI).
+        </p>
+
+        <div class="hero__ctas">
+          <a href="#area-digital" class="btn-area">
+            <span class="btn-area__principal">Direito Digital</span>
+            <span class="btn-area__sec">LGPD, Golpes e Contas Bloqueadas</span>
+          </a>
+          <a href="#area-trabalhista" class="btn-area">
+            <span class="btn-area__principal">Direito Trabalhista</span>
+            <span class="btn-area__sec">Bancário: horas extras, metas e assédio<br/>Programa de demissão voluntária (PDV/PDI)</span>
+          </a>
+        </div>
+
+        <div class="hero__cta-final">
+          <a href="https://wa.me/5516981063384" target="_blank" rel="noopener" class="btn-whatsapp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3 4.8 4.2 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4z"/>
+              <path d="M20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.2zM12 21.8c-1.8 0-3.6-.5-5.2-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.5 2 13.8 2 12 2 6.5 6.5 2 12 2c2.7 0 5.2 1 7.1 2.9C21 6.8 22 9.3 22 12c0 5.5-4.5 9.8-10 9.8z"/>
+            </svg>
+            Falar com o advogado no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         2. SITUAÇÕES (DOR)
+         ===================================================== -->
+    <section class="situacoes" id="situacoes" data-secao-fundo="claro">
+      <div class="situacoes__inner reveal">
+        <span class="pretitulo">Você está passando por isso?</span>
+        <h2>Situações em que a orientação jurídica pode ser necessária</h2>
+
+        <ul class="situacoes__lista">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 9V7a7 7 0 0 1 14 0v2"/><rect x="4" y="9" width="16" height="12" rx="1.5"/></svg>
+            <span>Conta do Instagram, WhatsApp ou Mercado Livre bloqueada</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2L3 7v6c0 5 4 9 9 9s9-4 9-9V7l-9-5z"/><line x1="9" y1="11" x2="15" y2="11"/></svg>
+            <span>Sofreu golpe ou fraude digital (incluindo golpe do PIX)</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="16" x2="13" y2="16"/></svg>
+            <span>Precisa adequar sua empresa à LGPD e proteger dados pessoais</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+            <span>Recebe cobrança abusiva de metas no trabalho</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 16 14"/></svg>
+            <span>Dúvidas sobre horas extras ou enquadramento como cargo de confiança bancário</span>
+          </li>
+        </ul>
+
+        <p class="situacoes__nota">Se alguma dessas situações se aplica, a análise jurídica do caso é recomendada.</p>
+
+        <a href="https://wa.me/5516981063384" target="_blank" rel="noopener" class="btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3 4.8 4.2 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4z"/>
+            <path d="M20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.2zM12 21.8c-1.8 0-3.6-.5-5.2-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.5 2 13.8 2 12 2 6.5 6.5 2 12 2c2.7 0 5.2 1 7.1 2.9C21 6.8 22 9.3 22 12c0 5.5-4.5 9.8-10 9.8z"/>
+          </svg>
+          Falar com o advogado
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         3. ÁREAS DE ATUAÇÃO
+         ===================================================== -->
+    <section class="areas" id="areas" data-secao-fundo="claro">
+      <div class="areas__header reveal">
+        <span class="pretitulo">Áreas de Atuação</span>
+        <h2>Atuação especializada</h2>
+      </div>
+
+      <div class="areas__grid">
+        <!-- CARD 1 — DIREITO DIGITAL -->
+        <article class="card-area reveal" id="area-digital">
+          <svg class="card-area__icone" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="28" cy="28" r="22" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M6 28h44M28 6c5.5 6 8 14 8 22s-2.5 16-8 22c-5.5-6-8-14-8-22s2.5-16 8-22z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M28 22 L28 22 M28 28 L28 28 M28 34 L28 34" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+
+          <span class="pretitulo">Área 1</span>
+          <h3 class="card-area__titulo">LGPD, Golpes Digitais e Contas Bloqueadas</h3>
+          <p class="card-area__sub">Direito Digital</p>
+          <p class="card-area__desc">Atuação em demandas envolvendo proteção de dados, fraudes digitais e problemas com plataformas online.</p>
+
+          <ul class="bullets">
+            <li>Adequação à LGPD para empresas e profissionais</li>
+            <li>Atuação como encarregado de dados (DPO)</li>
+            <li>Recuperação de contas bloqueadas</li>
+            <li>Golpes e fraudes (incluindo PIX)</li>
+            <li>Remoção de conteúdo na internet</li>
+          </ul>
+
+          <a href="https://wa.me/5516981063384" target="_blank" rel="noopener" class="btn-card">
+            Falar sobre meu caso
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- CARD 2 — DIREITO TRABALHISTA BANCÁRIO -->
+        <article class="card-area reveal" id="area-trabalhista">
+          <svg class="card-area__icone" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M10 50 L46 50" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M14 50 L14 22 M22 50 L22 22 M28 50 L28 22 M34 50 L34 22 M42 50 L42 22" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M8 22 L48 22 L28 8 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <line x1="18" y1="16" x2="38" y2="16" stroke="#D4AF37" stroke-width="1.5"/>
+          </svg>
+
+          <span class="pretitulo">Área 2</span>
+          <h3 class="card-area__titulo">Direitos Trabalhistas de Bancários</h3>
+          <p class="card-area__sub">Direito Trabalhista Bancário</p>
+          <p class="card-area__desc">Atuação técnica em demandas envolvendo jornada, remuneração e condições de trabalho no setor bancário.</p>
+
+          <ul class="bullets">
+            <li>Horas extras e jornada</li>
+            <li>Cargo de confiança bancário</li>
+            <li>Metas abusivas e assédio</li>
+            <li>PDV e rescisões</li>
+            <li>Acordos trabalhistas</li>
+            <li>Programa de demissão voluntária</li>
+          </ul>
+
+          <a href="https://wa.me/5516981063384" target="_blank" rel="noopener" class="btn-card">
+            Falar sobre meu caso
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         4. COMO FUNCIONA O ATENDIMENTO
+         ===================================================== -->
+    <section class="processo" id="processo" data-secao-fundo="claro">
+      <div class="processo__header reveal">
+        <span class="pretitulo">Atendimento</span>
+        <h2>Como funciona o atendimento</h2>
+      </div>
+
+      <div class="processo__passos">
+        <div class="passo reveal">
+          <div class="passo__numero" aria-hidden="true"><span>1</span></div>
+          <h3>Contato inicial</h3>
+          <p>Você entra em contato pelo WhatsApp ou e-mail.</p>
+        </div>
+
+        <div class="passo reveal">
+          <div class="passo__numero" aria-hidden="true"><span>2</span></div>
+          <h3>Análise do caso</h3>
+          <p>O caso é avaliado com base nas informações apresentadas.</p>
+        </div>
+
+        <div class="passo reveal">
+          <div class="passo__numero" aria-hidden="true"><span>3</span></div>
+          <h3>Orientação jurídica</h3>
+          <p>São indicadas as medidas possíveis conforme a situação.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         5. PUBLICAÇÕES (Artigos + Instagram)
+         ===================================================== -->
+    <section class="publicacoes" id="publicacoes" data-secao-fundo="claro">
+      <div class="publicacoes__header reveal">
+        <span class="pretitulo">Publicações</span>
+        <h2>Artigos e publicações</h2>
+        <p>Conteúdo jurídico informativo sobre temas de Direito Digital e Direito Trabalhista, com finalidade exclusivamente educativa.</p>
+        <p class="disclaimer">As informações aqui veiculadas não constituem aconselhamento jurídico específico, que depende sempre da análise individualizada de cada caso por profissional habilitado.</p>
+      </div>
+
+      <div class="publicacoes__grid">
+        <article class="artigo-card reveal">
+          <div class="artigo-card__meta">
+            <span class="artigo-card__data">Em breve</span>
+            <span class="artigo-card__badge">Direito Digital</span>
+          </div>
+          <h3 class="artigo-card__titulo">O que é a LGPD e quem precisa se adequar</h3>
+          <p class="artigo-card__resumo">Uma visão geral sobre a Lei Geral de Proteção de Dados, suas obrigações principais e quem deve adequar suas operações ao novo marco regulatório.</p>
+          <a href="#" class="artigo-card__link">Continuar leitura →</a>
+        </article>
+
+        <article class="artigo-card reveal">
+          <div class="artigo-card__meta">
+            <span class="artigo-card__data">Em breve</span>
+            <span class="artigo-card__badge">Direito Trabalhista</span>
+          </div>
+          <h3 class="artigo-card__titulo">Cargo de confiança bancário: requisitos e implicações</h3>
+          <p class="artigo-card__resumo">Análise dos requisitos legais para enquadramento no cargo de confiança bancário e seus reflexos sobre jornada e remuneração.</p>
+          <a href="#" class="artigo-card__link">Continuar leitura →</a>
+        </article>
+
+        <article class="artigo-card reveal">
+          <div class="artigo-card__meta">
+            <span class="artigo-card__data">Em breve</span>
+            <span class="artigo-card__badge">Direito Digital</span>
+          </div>
+          <h3 class="artigo-card__titulo">Como solicitar a remoção de conteúdo na internet</h3>
+          <p class="artigo-card__resumo">Caminhos administrativos e judiciais para a remoção de conteúdo ofensivo, vexatório ou desatualizado em plataformas digitais.</p>
+          <a href="#" class="artigo-card__link">Continuar leitura →</a>
+        </article>
+      </div>
+
+      <!-- BLOCO INSTAGRAM -->
+      <div class="instagram-bloco reveal">
+        <div class="instagram-bloco__header">
+          <div class="instagram-bloco__titulo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="4"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+            <h3>No Instagram</h3>
+            <span class="instagram-bloco__handle">@guilhermegunela</span>
+          </div>
+          <a href="https://instagram.com/guilhermegunela" target="_blank" rel="noopener" class="instagram-link">Ver perfil completo →</a>
+        </div>
+
+        <!--
+          EMBED INSTAGRAM:
+          Para exibir posts reais do feed, substitua cada <a class="ig-card"> abaixo por
+          um blockquote oficial do Instagram (Compartilhar > Incorporar > copiar código),
+          algo como:
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/POSTID/" data-instgrm-version="14"></blockquote>
+          E adicione no final do <body> uma única vez:
+            <script async src="//www.instagram.com/embed.js"></script>
+
+          Para um feed dinâmico, considere widgets como Elfsight, Tagembed, EmbedSocial ou Behold.so.
+        -->
+        <div class="instagram-grid">
+          <a href="https://instagram.com/guilhermegunela" target="_blank" rel="noopener" class="ig-card" aria-label="Ver post no Instagram de @guilhermegunela">
+            <svg class="ig-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="4"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+            <span class="ig-card__texto">Post recente</span>
+          </a>
+          <a href="https://instagram.com/guilhermegunela" target="_blank" rel="noopener" class="ig-card" aria-label="Ver post no Instagram de @guilhermegunela">
+            <svg class="ig-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="4"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+            <span class="ig-card__texto">Post recente</span>
+          </a>
+          <a href="https://instagram.com/guilhermegunela" target="_blank" rel="noopener" class="ig-card" aria-label="Ver post no Instagram de @guilhermegunela">
+            <svg class="ig-card__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="4"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+            <span class="ig-card__texto">Post recente</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         6. AVALIAÇÕES GOOGLE
+         ===================================================== -->
+    <section class="avaliacoes" id="avaliacoes" data-secao-fundo="claro">
+      <div class="avaliacoes__header reveal">
+        <span class="pretitulo">Avaliações</span>
+        <h2>O que dizem os clientes</h2>
+        <p>Avaliações verificadas no Google.</p>
+      </div>
+
+      <!--
+        AVALIAÇÕES GOOGLE — INSTRUÇÕES PARA EMBED:
+
+        Opção 1 (recomendada) — Elfsight Google Reviews:
+          1. Crie um widget em https://elfsight.com/google-reviews-widget/
+          2. Cole DENTRO de .avaliacoes__embed (substituindo o placeholder):
+             <div class="elfsight-app-XXXXXXXX" data-elfsight-app-lazy></div>
+             <script src="https://static.elfsight.com/platform/platform.js" async></script>
+
+        Opção 2 — Trustindex (gratuito até 10 avaliações):
+          https://www.trustindex.io/
+          Gera <div id="trustindex-widget" ...></div> + script.
+
+        Opção 3 — Iframe direto do Google Maps (apenas mostra o local, não as reviews):
+          <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="360" style="border:0;" loading="lazy"></iframe>
+
+        Enquanto não houver embed configurado, o placeholder abaixo será exibido.
+      -->
+      <div class="avaliacoes__embed reveal">
+        <svg class="avaliacoes__placeholder-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <polygon points="12 2 15 8.5 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 9 8.5 12 2"/>
+        </svg>
+        <h3 class="avaliacoes__placeholder-titulo">Avaliações em breve</h3>
+        <p class="avaliacoes__placeholder-texto">Em breve, esta seção exibirá as avaliações verificadas dos clientes diretamente do Google. Aguarde a publicação.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         7. SOBRE
+         ===================================================== -->
+    <section class="sobre" id="sobre" data-secao-fundo="claro">
+      <div class="sobre__inner">
+        <div class="sobre__foto reveal">
+          <img src="foto-perfil.jpg" alt="Foto profissional de Guilherme Gunela" loading="lazy" />
+        </div>
+
+        <div class="sobre__conteudo reveal">
+          <span class="pretitulo">Sobre o advogado</span>
+          <h2>Trajetória e atuação</h2>
+
+          <p>Guilherme Gunela é advogado regularmente inscrito na OAB/SP sob o nº 547.124, com atuação em Direito Digital (LGPD • plataformas online • Golpe do PIX) e Direito Trabalhista Bancário (horas extras • metas abusivas • cargos de confiança • programas de demissão voluntária).</p>
+
+          <p>Graduado pela Faculdade de Direito de Franca, possui especialização em Direito Digital e em Direito do Trabalho e Processual Trabalhista, áreas em que concentra sua prática profissional.</p>
+
+          <p>Atende clientes em Ribeirão Preto/SP de forma presencial e em todo o Brasil de forma remota, oferecendo atendimento em português e inglês.</p>
+
+          <div class="formacao">
+            <h3>Missão</h3>
+            <p class="missao">Prestar orientação jurídica com base em rigor técnico, análise individualizada e condução estratégica, em demandas relacionadas ao ambiente digital e às relações de trabalho.</p>
+          </div>
+
+          <div class="formacao">
+            <h3>Visão</h3>
+            <p class="missao">Atuar com ênfase na prevenção jurídica e na adaptação contínua às transformações do ambiente digital e das relações de trabalho, por meio de abordagem não padronizada.</p>
+          </div>
+
+          <div class="formacao">
+            <h3>Valores</h3>
+            <ul class="formacao__lista">
+              <li>Rigor técnico e análise individualizada</li>
+              <li>Discrição e confidencialidade</li>
+              <li>Precisão na condução jurídica</li>
+              <li>Clareza e acompanhamento contínuo</li>
+            </ul>
+          </div>
+
+          <div class="formacao">
+            <h3>Formação e qualificações</h3>
+            <ul class="formacao__lista">
+              <li>Bacharel em Direito — Faculdade de Direito de Franca</li>
+              <li>Especialista em Direito Digital</li>
+              <li>Especialista em Direito do Trabalho e Processual Trabalhista</li>
+              <li>Inscrição: OAB/SP nº 547.124</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         8. CONTEÚDO JURÍDICO
+         ===================================================== -->
+    <section class="juridico" id="juridico" data-secao-fundo="claro">
+      <div class="juridico__header reveal">
+        <span class="pretitulo">Conteúdo Jurídico</span>
+        <h2>Materiais e cursos</h2>
+        <p>Materiais didáticos e cursos sobre Direito Digital, Direito Trabalhista e temas correlatos. Conteúdos elaborados com finalidade exclusivamente educativa.</p>
+      </div>
+
+      <div class="juridico__cards">
+        <div class="juridico-card reveal">
+          <span class="juridico-card__badge">Em breve</span>
+          <svg class="juridico-card__icone" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6 8 L20 8 L20 32 L6 32 Q4 32 4 30 L4 10 Q4 8 6 8 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M20 8 L34 8 Q36 8 36 10 L36 30 Q36 32 34 32 L20 32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <line x1="9" y1="14" x2="16" y2="14" stroke="#D4AF37" stroke-width="1.2"/>
+            <line x1="9" y1="18" x2="16" y2="18" stroke="#D4AF37" stroke-width="1.2"/>
+            <line x1="24" y1="14" x2="31" y2="14" stroke="#D4AF37" stroke-width="1.2"/>
+            <line x1="24" y1="18" x2="31" y2="18" stroke="#D4AF37" stroke-width="1.2"/>
+          </svg>
+          <h3>E-book: Comunicação ética para advogados</h3>
+          <p>Guia prático sobre o Provimento nº 205/2021 do CFOAB e as boas práticas de comunicação ética na advocacia.</p>
+        </div>
+
+        <div class="juridico-card reveal">
+          <span class="juridico-card__badge">Em breve</span>
+          <svg class="juridico-card__icone" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="4" y="8" width="32" height="22" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M14 16 L9 20 L14 24" stroke="#D4AF37" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M26 16 L31 20 L26 24" stroke="#D4AF37" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="22" y1="14" x2="18" y2="26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="14" y1="34" x2="26" y2="34" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="20" y1="30" x2="20" y2="34" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <h3>Claude Code na Advocacia — Como usar?</h3>
+          <p>Uso prático e ético de ferramentas de IA generativa, com foco em Claude Code, aplicado ao dia a dia jurídico.</p>
+        </div>
+      </div>
+
+      <div class="lista-espera reveal">
+        <h3>Receba aviso do lançamento</h3>
+        <p>Cadastre seu e-mail para ser notificado quando os primeiros materiais forem publicados. Sem envios em massa — apenas comunicações sobre lançamentos.</p>
+
+        <!-- Form de lista de espera — integrado ao Formspree (https://formspree.io/f/mzdogpya).
+             Captura e-mails para aviso de lançamento dos materiais educacionais. -->
+        <form class="form-espera" id="formEspera" action="https://formspree.io/f/mzdogpya" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="Lista de espera — Materiais educacionais (site)" />
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true" />
+          <input type="email" name="_replyto" id="emailEspera" placeholder="seu@email.com" required aria-label="Seu e-mail" />
+          <button type="submit" class="btn-marinho" id="btnEnviarEspera">Quero ser avisado</button>
+        </form>
+
+        <label class="checkbox-linha">
+          <input type="checkbox" id="consentEspera" required />
+          <span>Concordo com o tratamento do meu e-mail para esta finalidade, conforme a <a href="#" data-modal="privacidade">Política de Privacidade</a>.</span>
+        </label>
+
+        <p class="form-msg" id="msgEspera" role="status" aria-live="polite"></p>
+      </div>
+
+      <p class="juridico__disclaimer">Os materiais educacionais aqui disponibilizados não substituem a consulta jurídica individualizada e não constituem oferta de serviços advocatícios. A atividade educacional é exercida com fundamento na Lei nº 8.906/1994 (Estatuto da Advocacia) e no Provimento nº 205/2021 do CFOAB, que autoriza o exercício do magistério pelo advogado.</p>
+    </section>
+
+    <!-- =====================================================
+         9. CTA FINAL
+         ===================================================== -->
+    <section class="cta-final" data-secao-fundo="escuro">
+      <div class="cta-final__inner reveal">
+        <span class="filete-bloco" aria-hidden="true"></span>
+        <h2>Precisa de orientação jurídica para o seu caso?</h2>
+        <p>Fale com o advogado e receba uma análise inicial da sua situação.</p>
+        <a href="https://wa.me/5516981063384" target="_blank" rel="noopener" class="btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3 4.8 4.2 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4z"/>
+            <path d="M20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.2zM12 21.8c-1.8 0-3.6-.5-5.2-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.5 2 13.8 2 12 2 6.5 6.5 2 12 2c2.7 0 5.2 1 7.1 2.9C21 6.8 22 9.3 22 12c0 5.5-4.5 9.8-10 9.8z"/>
+          </svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         10. CONTATO
+         ===================================================== -->
+    <section class="contato" id="contato" data-secao-fundo="escuro">
+      <div class="contato__header reveal">
+        <span class="pretitulo">Contato</span>
+        <h2>Entre em contato</h2>
+        <p>Para esclarecer dúvidas ou solicitar uma consulta jurídica, entre em contato pelos canais abaixo. O retorno é feito em horário comercial.</p>
+      </div>
+
+      <div class="contato__grid">
+        <ul class="info-lista reveal" aria-label="Informações de contato">
+          <li>
+            <svg class="info-lista__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="1"/>
+              <path d="M3 7l9 6 9-6"/>
+            </svg>
+            <div class="info-lista__texto">
+              <span class="info-lista__rotulo">E-mail</span>
+              <a href="mailto:contato@guilhermegunela.adv.br" class="info-lista__valor">contato@guilhermegunela.adv.br</a>
+            </div>
+          </li>
+
+          <li>
+            <svg class="info-lista__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M20.5 3.5A11 11 0 0 0 3.5 17.5L2 22l4.7-1.4A11 11 0 1 0 20.5 3.5z"/>
+            </svg>
+            <div class="info-lista__texto">
+              <span class="info-lista__rotulo">WhatsApp</span>
+              <a href="https://wa.me/5516981063384" target="_blank" rel="noopener" class="info-lista__valor">(16) 98106-3384</a>
+            </div>
+          </li>
+
+          <li>
+            <svg class="info-lista__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 22s8-7 8-13a8 8 0 0 0-16 0c0 6 8 13 8 13z"/>
+              <circle cx="12" cy="9" r="3"/>
+            </svg>
+            <div class="info-lista__texto">
+              <span class="info-lista__rotulo">Atendimento presencial</span>
+              <span class="info-lista__valor">Ribeirão Preto/SP</span>
+            </div>
+          </li>
+
+          <li>
+            <svg class="info-lista__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+            </svg>
+            <div class="info-lista__texto">
+              <span class="info-lista__rotulo">Atendimento remoto</span>
+              <span class="info-lista__valor">Todo o Brasil — em português e inglês</span>
+            </div>
+          </li>
+
+          <li>
+            <svg class="info-lista__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="4"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+            <div class="info-lista__texto">
+              <span class="info-lista__rotulo">Instagram</span>
+              <a href="https://instagram.com/guilhermegunela" target="_blank" rel="noopener" class="info-lista__valor">@guilhermegunela</a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Form de contato — integrado ao Formspree (https://formspree.io/f/mbdwyrqr).
+             Envia diretamente para contato@guilhermegunela.adv.br.
+             O honeypot _gotcha é um anti-spam nativo do Formspree (campo invisível para bots). -->
+        <form class="form-contato reveal" id="formContato" action="https://formspree.io/f/mbdwyrqr" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="Novo contato pelo site — Guilherme Gunela Advocacia" />
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true" />
+
+          <div class="form-row">
+            <div class="form-grupo">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" required autocomplete="name" />
+            </div>
+            <div class="form-grupo">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="_replyto" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-grupo">
+              <label for="telefone">Telefone (opcional)</label>
+              <input type="tel" id="telefone" name="telefone" autocomplete="tel" />
+            </div>
+            <div class="form-grupo">
+              <label for="assunto">Assunto</label>
+              <select id="assunto" name="assunto" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="Direito Digital">Direito Digital</option>
+                <option value="Direito Trabalhista">Direito Trabalhista</option>
+                <option value="Outros">Outros</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grupo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+          </div>
+
+          <label class="checkbox-linha">
+            <input type="checkbox" id="consentContato" required />
+            <span>Concordo com a <a href="#" data-modal="privacidade">Política de Privacidade</a> e o tratamento dos meus dados conforme a LGPD.</span>
+          </label>
+
+          <button type="submit" class="btn-dourado" id="btnEnviarContato">Enviar mensagem</button>
+
+          <p class="form-aviso">Os dados fornecidos serão utilizados exclusivamente para retorno do contato solicitado, conforme nossa Política de Privacidade.</p>
+
+          <p class="form-feedback" id="msgContato" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       RODAPÉ
+       ===================================================== -->
+  <footer class="rodape">
+    <div class="rodape__inner">
+      <div class="rodape__grid">
+        <div class="rodape__coluna">
+          <div class="rodape__identificacao">
+            <div class="rodape__marca">
+              <img src="logo-monograma-dourado.png" alt="Guilherme Gunela Advocacia" class="rodape__marca-logo" />
+              <div class="rodape__marca-texto">
+                <span class="rodape__marca-nome">Guilherme Gunela</span>
+                <span class="rodape__marca-sub">Advocacia</span>
+              </div>
+            </div>
+            <p class="rodape__oab">OAB/SP 547.124</p>
+          </div>
+        </div>
+
+        <div class="rodape__coluna">
+          <h4>Navegação</h4>
+          <ul class="rodape__lista">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#situacoes">Situações</a></li>
+            <li><a href="#areas">Áreas de Atuação</a></li>
+            <li><a href="#processo">Atendimento</a></li>
+            <li><a href="#publicacoes">Publicações</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#juridico">Conteúdo Jurídico</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="rodape__coluna">
+          <h4>Contato</h4>
+          <ul class="rodape__lista">
+            <li><a href="mailto:contato@guilhermegunela.adv.br">contato@guilhermegunela.adv.br</a></li>
+            <li><a href="https://wa.me/5516981063384" target="_blank" rel="noopener">(16) 98106-3384</a></li>
+            <li>Ribeirão Preto/SP</li>
+          </ul>
+        </div>
+
+        <div class="rodape__coluna">
+          <h4>Legal</h4>
+          <ul class="rodape__lista">
+            <li><a href="#" data-modal="privacidade">Política de Privacidade</a></li>
+            <li><a href="#" data-modal="aviso">Aviso Legal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rodape__divisor" aria-hidden="true"></div>
+
+      <p class="rodape__copy">© 2026 Guilherme Gunela Advocacia. Todos os direitos reservados.</p>
+      <p class="rodape__provimento">Este site tem caráter meramente informativo, em conformidade com o Provimento nº 205/2021 do Conselho Federal da OAB. As informações aqui veiculadas não constituem captação de clientela nem oferta de serviços, e não substituem a consulta jurídica individualizada.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       BOTÕES FLUTUANTES (WhatsApp + Instagram) — em toda a página
+       ===================================================== -->
+  <div class="botoes-flutuantes" id="botoesFlutuantes">
+    <a href="https://wa.me/5516981063384" target="_blank" rel="noopener"
+       class="btn-flutuante btn-flutuante--whatsapp"
+       aria-label="Falar com o advogado no WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3 4.8 4.2 1.8.8 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4z"/>
+        <path d="M20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.2zM12 21.8c-1.8 0-3.6-.5-5.2-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.5 2 13.8 2 12 2 6.5 6.5 2 12 2c2.7 0 5.2 1 7.1 2.9C21 6.8 22 9.3 22 12c0 5.5-4.5 9.8-10 9.8z"/>
+      </svg>
+    </a>
+
+    <a href="https://instagram.com/guilhermegunela" target="_blank" rel="noopener"
+       class="btn-flutuante btn-flutuante--instagram"
+       aria-label="Ver perfil no Instagram @guilhermegunela">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="4.5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- =====================================================
+       BANNER COOKIES (LGPD)
+       ===================================================== -->
+  <!-- Estado em memória apenas — substituir por document.cookie ou localStorage para persistir. -->
+  <div class="cookies" id="cookies" role="dialog" aria-label="Aviso de cookies" aria-live="polite">
+    <div class="cookies__inner">
+      <p class="cookies__texto">Este site utiliza cookies. Utilizamos cookies essenciais para o funcionamento do site e, mediante seu consentimento, cookies analíticos para entendermos como o site é utilizado. <a href="#" data-modal="privacidade">Saiba mais</a>.</p>
+      <div class="cookies__botoes">
+        <button class="btn-cookie btn-cookie--secundario" id="cookiesEssenciais">Apenas essenciais</button>
+        <button class="btn-cookie btn-cookie--primario" id="cookiesTodos">Aceitar todos</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       MODAL — POLÍTICA DE PRIVACIDADE
+       ===================================================== -->
+  <div class="modal" id="modal-privacidade" role="dialog" aria-modal="true" aria-labelledby="titulo-privacidade">
+    <div class="modal__conteudo">
+      <button class="modal__fechar" data-fechar-modal aria-label="Fechar modal">×</button>
+      <h2 id="titulo-privacidade">Política de Privacidade</h2>
+      <p class="modal__atualizacao">Última atualização: 03/05/2026</p>
+
+      <h3>1. Identificação do Controlador</h3>
+      <p>Esta Política de Privacidade aplica-se ao site guilhermegunela.adv.br, mantido por Guilherme Gunela, advogado inscrito na OAB/SP sob o nº 547.124, com sede profissional em Ribeirão Preto/SP, doravante denominado "Controlador".</p>
+
+      <h3>2. Definições</h3>
+      <p>Para fins desta Política:</p>
+      <ul>
+        <li><strong>Dados Pessoais:</strong> informações que identificam ou tornam identificável uma pessoa natural;</li>
+        <li><strong>Dados Sensíveis:</strong> dados sobre origem racial, convicção religiosa, saúde, biometria, entre outros;</li>
+        <li><strong>Tratamento:</strong> toda operação realizada com dados pessoais;</li>
+        <li><strong>Titular:</strong> pessoa natural a quem os dados se referem;</li>
+        <li><strong>Controlador:</strong> responsável pelas decisões sobre o tratamento;</li>
+        <li><strong>Operador:</strong> terceiro que trata dados em nome do Controlador.</li>
+      </ul>
+
+      <h3>3. Dados coletados</h3>
+      <p>Os dados tratados variam conforme a relação estabelecida com o escritório e a legislação aplicável:</p>
+
+      <h4>3.1. Dados fornecidos diretamente</h4>
+      <ul>
+        <li>Nome, e-mail, telefone;</li>
+        <li>Informações enviadas via formulário ou contato.</li>
+      </ul>
+
+      <h4>3.2. Dados para prestação de serviços jurídicos</h4>
+      <p>Quando necessário à atuação profissional:</p>
+      <ul>
+        <li>Dados de identificação (CPF, RG, CNH etc.);</li>
+        <li>Dados profissionais e acadêmicos;</li>
+        <li>Dados financeiros e patrimoniais;</li>
+        <li>Informações constantes de processos judiciais ou administrativos.</li>
+      </ul>
+
+      <h4>3.3. Dados de navegação</h4>
+      <ul>
+        <li>Endereço IP;</li>
+        <li>Data e hora de acesso;</li>
+        <li>Informações de dispositivo.</li>
+      </ul>
+
+      <h4>3.4. Dados sensíveis</h4>
+      <p>Somente serão tratados quando:</p>
+      <ul>
+        <li>Estritamente necessários à prestação do serviço jurídico;</li>
+        <li>Amparados por base legal adequada (art. 11 da LGPD).</li>
+      </ul>
+
+      <h4>3.5. Disposições adicionais</h4>
+      <p>O cadastro de pessoas jurídicas como Usuário da Plataforma deverá ser realizado necessariamente por um representante legal devidamente autorizado para tanto. Para fins desta Política, quando o Usuário for uma pessoa jurídica, o seu representante legal também será considerado "Usuário", na medida em que seus dados pessoais sejam fornecidos e tratados na Plataforma.</p>
+      <p>Não coletamos ou conscientemente solicitamos informações de menores de 18 anos. Usuários menores de 18 anos não devem nos enviar informações por meio da nossa Plataforma. Se tomarmos conhecimento de que coletamos informações de um indivíduo menor de 18 anos, desconsideraremos as informações fornecidas e não as manteremos em nossas bases.</p>
+      <p>Poderá haver acesso a um determinado rol de dados pessoais seus ou até mesmo dados pessoais de outros envolvidos em um determinado caso (por exemplo, a outra parte em um processo judicial), a depender do objeto ou razão da demanda.</p>
+
+      <h3>4. Finalidades e bases legais</h3>
+      <ul>
+        <li><strong>Atendimento de contato</strong> → Execução de medidas preliminares (art. 7º, V);</li>
+        <li><strong>Prestação de serviços jurídicos</strong> → Execução de contrato e exercício regular de direitos (art. 7º, V e VI);</li>
+        <li><strong>Cumprimento de obrigações legais</strong> → Obrigação legal (art. 7º, II);</li>
+        <li><strong>Segurança e prevenção de fraudes</strong> → Legítimo interesse (art. 7º, IX);</li>
+        <li><strong>Envio de conteúdos informativos</strong> → Consentimento (art. 7º, I);</li>
+        <li><strong>Análise de navegação</strong> → Consentimento.</li>
+      </ul>
+
+      <h3>5. Cookies e tecnologias</h3>
+      <p>Utilizamos cookies essenciais e analíticos (mediante consentimento). É possível bloquear ou excluir cookies diretamente nas configurações do navegador.</p>
+
+      <h4>Como gerenciar cookies — links úteis</h4>
+      <ul>
+        <li>Google Chrome: chrome://settings/cookies</li>
+        <li>Mozilla Firefox: about:preferences#privacy</li>
+        <li>Microsoft Edge: edge://settings/privacy</li>
+        <li>Safari (macOS/iOS): Preferências → Privacidade</li>
+      </ul>
+      <p>E-mails de marketing podem conter pixels de rastreamento para verificar se a mensagem foi aberta e quais links foram clicados, visando personalizar o conteúdo de seu interesse.</p>
+
+      <h4>Links de terceiros</h4>
+      <p>Nossos ambientes virtuais podem oferecer links para redirecionamento a websites externos como Instagram, Facebook, LinkedIn e YouTube, os quais possuem políticas de privacidade independentes. Esta Política não se aplica a esses sites, de modo que não nos responsabilizamos pela forma como os seus dados pessoais serão tratados por esses terceiros.</p>
+      <p>Nós nos reservamos o direito de enviar e-mails aos nossos clientes, parceiros e terceiros que tenham de alguma maneira se relacionado com o escritório, com o intuito de apresentar informações que julgamos ser do seu interesse, sendo que você poderá solicitar o seu descadastramento dessas listas de distribuição no rodapé das mensagens encaminhadas. Além dos cookies, nossos e-mails relacionados a marketing podem conter pixel de rastreamento, também conhecidos como web beacon, web bug, tracking bug ou tracking pixel, que tem o objetivo de nos informar se nossos e-mails são abertos e para verificar todos os cliques em links dentro do e-mail. Podemos usar essas informações (como identidade pessoal e e-mail) para determinar quais de nossos e-mails são mais interessantes para você e para questionar se os usuários que não abrem nossos e-mails desejam continuar a recebê-los. O pixel será excluído quando você excluir o e-mail. Se você não deseja que o pixel seja baixado para o seu dispositivo, você deve escolher não clicar nos links que enviamos a você.</p>
+
+      <h3>6. Compartilhamento de dados</h3>
+      <p>Os dados poderão ser compartilhados com provedores de tecnologia, parceiros profissionais e autoridades, quando necessário e conforme a lei.</p>
+
+      <h3>7. Transferência internacional</h3>
+      <p>Dados podem ser armazenados fora do Brasil com adoção de salvaguardas adequadas.</p>
+
+      <h3>8. Prazo de retenção</h3>
+      <p>Os dados serão mantidos pelo tempo necessário para cumprimento das finalidades e obrigações legais, sendo posteriormente eliminados ou anonimizados.</p>
+
+      <h3>9. Segurança da informação</h3>
+      <p>Adotamos criptografia, controle de acesso e boas práticas de segurança.</p>
+      <p><strong>Importante:</strong> nunca solicitamos senhas ou confirmação de dados pessoais por e-mail. Desconfie de mensagens suspeitas (phishing).</p>
+
+      <h3>10. Direitos do titular</h3>
+      <p>O titular pode acessar, corrigir, eliminar dados, revogar consentimento e exercer demais direitos previstos na LGPD. Alguns exemplos:</p>
+      <ul>
+        <li>Eliminação dos Dados Pessoais tratados com base no seu consentimento, exceto nas hipóteses de conservação de Dados Pessoais previstas na LGPD;</li>
+        <li>Informação sobre com quem compartilhamos os seus Dados Pessoais;</li>
+        <li>Informação sobre a possibilidade de não fornecer o seu consentimento e as consequências, sempre que aplicável;</li>
+        <li>Revogação do seu consentimento para o tratamento dos seus Dados Pessoais, quando os Dados Pessoais forem tratados com base no seu consentimento;</li>
+        <li>Oposição a tratamento que viole a LGPD.</li>
+      </ul>
+      <p>Contato: contato@guilhermegunela.adv.br</p>
+
+      <h3>11. Verificação de identidade</h3>
+      <p>Para proteção do titular, poderá ser solicitada confirmação de identidade antes do atendimento das requisições.</p>
+      <p><strong>Validação de identidade:</strong> o exercício de direitos pode ser limitado se revelar segredos de negócio ou prejudicar o cumprimento de obrigações legais.</p>
+
+      <h3>12. Encarregado (DPO)</h3>
+      <p>Guilherme Gunela<br/>contato@guilhermegunela.adv.br</p>
+
+      <h3>13. Alterações desta Política</h3>
+      <p>Esta Política pode ser atualizada periodicamente. A versão vigente estará sempre disponível nesta página, com a respectiva data da última atualização. Recomendamos consulta regular. Caso ainda permaneça alguma dúvida após a leitura completa desta política, você poderá contatar o nosso Encarregado (DPO) por meio do e-mail acima informado.</p>
+
+      <h3>14. Legislação e foro</h3>
+      <p>Aplicável a legislação brasileira, em especial pela Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e pelo Marco Civil da Internet (Lei nº 12.965/2014).</p>
+      <p>Foro: Ribeirão Preto/SP.</p>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       MODAL — AVISO LEGAL
+       ===================================================== -->
+  <div class="modal" id="modal-aviso" role="dialog" aria-modal="true" aria-labelledby="titulo-aviso">
+    <div class="modal__conteudo">
+      <button class="modal__fechar" data-fechar-modal aria-label="Fechar modal">×</button>
+      <h2 id="titulo-aviso">Aviso Legal</h2>
+
+      <h3>1. Caráter informativo</h3>
+      <p>Este site tem finalidade exclusivamente informativa, em conformidade com o Provimento nº 205/2021 do Conselho Federal da Ordem dos Advogados do Brasil, que regulamenta a publicidade e a informação na advocacia.</p>
+
+      <h3>2. Não constitui captação de clientela</h3>
+      <p>As informações aqui veiculadas não configuram oferta de serviços, captação de clientela ou mercantilização da advocacia.</p>
+
+      <h3>3. Não substitui consulta jurídica</h3>
+      <p>Os conteúdos publicados, especialmente artigos, não constituem aconselhamento jurídico específico. Cada caso concreto demanda análise individualizada por profissional habilitado.</p>
+
+      <h3>4. Atividade educacional</h3>
+      <p>Os materiais educacionais publicados (e-books, cursos e conteúdos correlatos) integram a atividade de magistério, expressamente autorizada ao advogado pelo art. 8º, parágrafo único, do Provimento nº 205/2021 do CFOAB.</p>
+
+      <h3>5. Inscrição profissional</h3>
+      <p>Guilherme Gunela — OAB/SP 547.124<br/>Sede profissional: Ribeirão Preto/SP</p>
+    </div>
+  </div>
+
+  <script>
+    /*
+       HEADER — sistema de 3 estados:
+       - tema-marinho-topo: fundo marinho, sem sombra (estado inicial sobre Hero, antes de rolar)
+       - tema-claro:        fundo branco c/ texto marinho (sobre seções de fundo escuro)
+       - tema-escuro:       fundo marinho c/ texto branco e sombra (sobre seções de fundo claro)
+
+       Lógica: o IntersectionObserver detecta qual seção está cruzando a faixa do header (top: 0..80px).
+       O header recebe o tema *inverso* ao fundo da seção, para sempre contrastar.
+       Exceção: enquanto a página está no topo absoluto (antes de rolar), o header fica em tema-marinho-topo.
+    */
+    const header = document.getElementById('header');
+    const secoes = document.querySelectorAll('[data-secao-fundo]');
+    let temaAtualSecao = 'escuro'; // fundo da seção atual (começa com hero = escuro)
+
+    function aplicarTemaHeader() {
+      // No topo absoluto, fica marinho-topo (sem sombra)
+      if (window.scrollY < 60) {
+        header.classList.remove('tema-claro', 'tema-escuro');
+        header.classList.add('tema-marinho-topo');
+        return;
+      }
+      header.classList.remove('tema-marinho-topo');
+      // Header recebe o tema INVERSO ao fundo da seção
+      if (temaAtualSecao === 'escuro') {
+        header.classList.add('tema-claro');
+        header.classList.remove('tema-escuro');
+      } else {
+        header.classList.add('tema-escuro');
+        header.classList.remove('tema-claro');
+      }
+    }
+
+    // Detecta qual seção está sob o header (linha de 80px do topo)
+    const observerHeader = new IntersectionObserver((entradas) => {
+      entradas.forEach((entrada) => {
+        if (entrada.isIntersecting) {
+          temaAtualSecao = entrada.target.getAttribute('data-secao-fundo');
+          aplicarTemaHeader();
+        }
+      });
+    }, {
+      // O rootMargin cria uma "linha sensora" logo abaixo do header.
+      // Top: -80px (descarta os 80px do topo); Bottom: -85% (apenas 15% superior da viewport conta).
+      rootMargin: '-80px 0px -85% 0px',
+      threshold: 0
+    });
+
+    secoes.forEach((s) => observerHeader.observe(s));
+
+    // Reage também ao scroll para o caso do topo absoluto
+    window.addEventListener('scroll', aplicarTemaHeader, { passive: true });
+    aplicarTemaHeader();
+
+    /* MENU MOBILE */
+    const hamburguer = document.getElementById('hamburguer');
+    const navList = document.getElementById('navList');
+
+    hamburguer.addEventListener('click', () => {
+      const aberto = navList.classList.toggle('is-open');
+      hamburguer.classList.toggle('is-open', aberto);
+      hamburguer.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+      hamburguer.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+    });
+
+    navList.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const item = link.closest('.nav__item--has-submenu');
+        if (item && link.classList.contains('nav__link--has-arrow') && window.innerWidth <= 768) {
+          e.preventDefault();
+          item.classList.toggle('is-open');
+          return;
+        }
+        navList.classList.remove('is-open');
+        hamburguer.classList.remove('is-open');
+        hamburguer.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* INTERSECTION OBSERVER — fade-in */
+    const elementosReveal = document.querySelectorAll('.reveal');
+    const observador = new IntersectionObserver((entradas) => {
+      entradas.forEach((entrada) => {
+        if (entrada.isIntersecting) {
+          entrada.target.classList.add('is-visible');
+          observador.unobserve(entrada.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    elementosReveal.forEach((el) => observador.observe(el));
+
+    /*
+       FORMULÁRIOS — integração real com Formspree.
+       Envia via fetch() em background, com tratamento de:
+       - validação HTML5
+       - consentimento LGPD
+       - estado de loading (botão desabilitado + texto "Enviando...")
+       - sucesso (mensagem dourada + reset)
+       - erro de rede ou erro do Formspree (mensagem em vermelho com fallback para WhatsApp)
+    */
+
+    async function enviarFormFormspree(form, msgEl, btnEl, textoBtnOriginal, mensagemSucesso) {
+      // Estado loading
+      const txtOriginal = btnEl.textContent;
+      btnEl.disabled = true;
+      btnEl.textContent = 'Enviando...';
+      btnEl.style.opacity = '0.7';
+      msgEl.textContent = '';
+
+      try {
+        const resposta = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (resposta.ok) {
+          msgEl.textContent = mensagemSucesso;
+          msgEl.style.color = '#D4AF37';
+          form.reset();
+        } else {
+          // Formspree retornou erro (ex.: limite mensal atingido)
+          const dados = await resposta.json().catch(() => ({}));
+          const erro = (dados.errors && dados.errors[0] && dados.errors[0].message)
+            ? dados.errors[0].message
+            : 'Não foi possível enviar agora. Tente novamente em instantes ou nos contate pelo WhatsApp.';
+          msgEl.textContent = erro;
+          msgEl.style.color = '#c0392b';
+        }
+      } catch (err) {
+        // Erro de rede / sem conexão
+        msgEl.textContent = 'Sem conexão. Verifique sua internet ou nos contate pelo WhatsApp.';
+        msgEl.style.color = '#c0392b';
+      } finally {
+        btnEl.disabled = false;
+        btnEl.textContent = txtOriginal;
+        btnEl.style.opacity = '';
+      }
+    }
+
+    /* Form de contato */
+    const formContato = document.getElementById('formContato');
+    const msgContato = document.getElementById('msgContato');
+    const btnContato = document.getElementById('btnEnviarContato');
+
+    formContato.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const consent = document.getElementById('consentContato').checked;
+      if (!consent) {
+        msgContato.textContent = 'Por favor, aceite a Política de Privacidade para prosseguir.';
+        msgContato.style.color = '#e6c659';
+        return;
+      }
+      if (!formContato.checkValidity()) {
+        formContato.reportValidity();
+        return;
+      }
+      enviarFormFormspree(
+        formContato,
+        msgContato,
+        btnContato,
+        'Enviar mensagem',
+        'Mensagem recebida. Entraremos em contato em horário comercial.'
+      );
+    });
+
+    /* Form de lista de espera */
+    const formEspera = document.getElementById('formEspera');
+    const msgEspera = document.getElementById('msgEspera');
+    const btnEspera = document.getElementById('btnEnviarEspera');
+
+    formEspera.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const consent = document.getElementById('consentEspera').checked;
+      const email = document.getElementById('emailEspera').value;
+      if (!email || !consent) {
+        msgEspera.textContent = 'Informe seu e-mail e aceite a política de privacidade.';
+        msgEspera.style.color = '#c0392b';
+        return;
+      }
+      if (!formEspera.checkValidity()) {
+        formEspera.reportValidity();
+        return;
+      }
+      enviarFormFormspree(
+        formEspera,
+        msgEspera,
+        btnEspera,
+        'Quero ser avisado',
+        'Cadastro recebido. Avisaremos quando os materiais forem publicados.'
+      );
+      // Reset extra: o checkbox não é parte do form, então reseta manualmente
+      setTimeout(() => {
+        const cb = document.getElementById('consentEspera');
+        if (cb) cb.checked = false;
+      }, 100);
+    });
+
+    /* COOKIES — estado de sessão. Trocar por localStorage para persistir. */
+    const cookies = document.getElementById('cookies');
+    const aceitarTodos = document.getElementById('cookiesTodos');
+    const aceitarEssenciais = document.getElementById('cookiesEssenciais');
+    let consentimentoCookies = null;
+
+    setTimeout(() => {
+      if (consentimentoCookies === null) {
+        cookies.classList.add('is-visible');
+        document.body.classList.add('cookies-visivel');
+      }
+    }, 1200);
+
+    function fecharCookies(escolha) {
+      consentimentoCookies = escolha;
+      cookies.classList.remove('is-visible');
+      document.body.classList.remove('cookies-visivel');
+    }
+
+    aceitarTodos.addEventListener('click', () => fecharCookies('todos'));
+    aceitarEssenciais.addEventListener('click', () => fecharCookies('essenciais'));
+
+    /* BOTÕES FLUTUANTES (WhatsApp + Instagram) — aparecem após rolar 250px */
+    const botoesFlutuantes = document.querySelectorAll('#botoesFlutuantes .btn-flutuante');
+    function mostrarBotoesFlutuantes() {
+      const visivel = window.scrollY > 250;
+      botoesFlutuantes.forEach((btn) => {
+        btn.classList.toggle('is-visible', visivel);
+      });
+    }
+    window.addEventListener('scroll', mostrarBotoesFlutuantes, { passive: true });
+    mostrarBotoesFlutuantes();
+
+    /* MODAIS */
+    const linksModal = document.querySelectorAll('[data-modal]');
+    const modalPrivacidade = document.getElementById('modal-privacidade');
+    const modalAviso = document.getElementById('modal-aviso');
+    const fecharModais = document.querySelectorAll('[data-fechar-modal]');
+
+    function abrirModal(tipo) {
+      const modal = tipo === 'privacidade' ? modalPrivacidade : modalAviso;
+      modal.classList.add('is-active');
+      document.body.style.overflow = 'hidden';
+      const fecharBtn = modal.querySelector('[data-fechar-modal]');
+      setTimeout(() => fecharBtn && fecharBtn.focus(), 100);
+    }
+
+    function fecharModalAtivo() {
+      document.querySelectorAll('.modal.is-active').forEach((m) => m.classList.remove('is-active'));
+      document.body.style.overflow = '';
+    }
+
+    linksModal.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        abrirModal(link.getAttribute('data-modal'));
+      });
+    });
+
+    fecharModais.forEach((btn) => btn.addEventListener('click', fecharModalAtivo));
+
+    [modalPrivacidade, modalAviso].forEach((modal) => {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) fecharModalAtivo();
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') fecharModalAtivo();
+    });
+  </script>
+
+</body>
+</html>
